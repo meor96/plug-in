@@ -1,0 +1,96 @@
+.er-referral-product-box {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    margin-bottom: 2em;
+    background: #fafafa;
+    padding: 2em;
+    text-align: center;
+}
+.er-product-img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 1em;
+    border-radius: 4px;
+}
+.er-referral-email-form {
+    margin-top: 1em;
+}
+.er-referral-email-form input[type="email"] {
+    padding: 0.5em;
+    width: 60%;
+    margin-right: 1em;
+}
+
+/* --- SHARE POPUP FIXES --- */
+.er-share-popup {
+    min-width: 210px;
+    min-height: 260px; /* Taller for all links */
+    max-height: none;
+    overflow: visible;
+    box-shadow: 0 5px 18px #ddd;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    padding: 18px 22px;
+    z-index: 10;
+    position: absolute;
+    right: 20px;
+    bottom: 60px;
+    display: none;
+}
+.er-share-popup h4 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.1em;
+}
+.er-share-popup .er-share-link {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #444;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 8px 0;
+    font-size: 1.07em;
+    transition: background 0.2s;
+}
+.er-share-popup .er-share-link:last-child {
+    margin-bottom: 0;
+}
+.er-share-popup .er-share-link:hover {
+    background: #f0f0f0;
+}
+.er-share-icon i {
+    font-size: 1.25em;
+    width: 28px;
+    text-align: center;
+    margin-right: 7px;
+}
+.er-share-popup .er-close-share {
+    background: #eee;
+    color: #333;
+    border: none;
+    border-radius: 3px;
+    padding: 4px 10px;
+    cursor: pointer;
+    float: right;
+    font-size: 0.95em;
+    margin-top: -6px;
+    margin-bottom: 5px;
+}
+
+/* --- END SHARE POPUP FIXES --- */
+
+.er-referral-email-form .button {
+    background: #007cba;
+    color: #fff;
+    border: none;
+    padding: 0.5em 1.2em;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.er-status.verified { color: green; }
+.er-status.not-verified { color: #999; }
+.er-unlock-btn.unlocked { background: #28a745; }
+.er-unlock-btn.locked { background: #ccc; cursor: not-allowed; }
